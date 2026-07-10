@@ -1,0 +1,552 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mistress Keysha + Becky – Complete Empire Playbook</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+        body {
+            background: #0d0d0d;
+            color: #e0e0e0;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.5rem;
+            border-left: 6px solid #b8860b;
+            padding-left: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: #f5e6d3;
+        }
+        h1 small {
+            font-size: 1rem;
+            font-weight: normal;
+            color: #b8860b;
+            display: block;
+            margin-top: 0.2rem;
+        }
+        h2 {
+            font-size: 1.8rem;
+            margin: 2.5rem 0 1.2rem 0;
+            color: #f5e6d3;
+            border-bottom: 2px solid #2a2a2a;
+            padding-bottom: 0.5rem;
+        }
+        h3 {
+            font-size: 1.3rem;
+            margin: 1.8rem 0 0.8rem 0;
+            color: #d4b483;
+        }
+        .card {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 1.8rem;
+            margin-bottom: 2rem;
+            border: 1px solid #2a2a2a;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+        }
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1.5rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+        th {
+            background: #2a2a2a;
+            text-align: left;
+            padding: 0.8rem;
+            color: #d4b483;
+        }
+        td {
+            padding: 0.8rem;
+            border-bottom: 1px solid #2a2a2a;
+            vertical-align: top;
+        }
+        a {
+            color: #d4b483;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #f5e6d3;
+        }
+        .btn {
+            display: inline-block;
+            background: #2a2a2a;
+            color: #d4b483;
+            padding: 0.5rem 1.2rem;
+            border-radius: 6px;
+            border: 1px solid #d4b483;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 0.2rem 0.2rem 0.2rem 0;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #d4b483;
+            color: #0d0d0d;
+        }
+        .btn-gold {
+            background: #b8860b;
+            color: #0d0d0d;
+            border-color: #b8860b;
+        }
+        .btn-gold:hover {
+            background: #d4b483;
+            border-color: #d4b483;
+        }
+        .btn-free {
+            background: #1e3a1e;
+            color: #7ddf7d;
+            border-color: #7ddf7d;
+        }
+        .btn-free:hover {
+            background: #7ddf7d;
+            color: #0d0d0d;
+        }
+        .btn-paid {
+            background: #3a1a1a;
+            color: #ff7d7d;
+            border-color: #ff7d7d;
+        }
+        .btn-paid:hover {
+            background: #ff7d7d;
+            color: #0d0d0d;
+        }
+        .btn-trial {
+            background: #3a3a1a;
+            color: #ffd97d;
+            border-color: #ffd97d;
+        }
+        .btn-trial:hover {
+            background: #ffd97d;
+            color: #0d0d0d;
+        }
+        .copy-box {
+            background: #0d0d0d;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #b8860b;
+            font-family: 'Courier New', monospace;
+            white-space: pre-wrap;
+            word-break: break-word;
+            margin: 1rem 0;
+        }
+        .highlight {
+            color: #b8860b;
+            font-weight: bold;
+        }
+        .free-badge {
+            background: #1e3a1e;
+            color: #7ddf7d;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .paid-badge {
+            background: #3a1a1a;
+            color: #ff7d7d;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .trial-badge {
+            background: #3a3a1a;
+            color: #ffd97d;
+            padding: 0.2rem 0.6rem;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .warning-box {
+            background: #1a0f0f;
+            border: 1px solid #8b0000;
+            padding: 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        .profile-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        ul,
+        ol {
+            margin-left: 1.8rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.4rem;
+        }
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 0.5rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .timeline-time {
+            font-weight: bold;
+            color: #b8860b;
+        }
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .month-card {
+            background: #141414;
+            border-radius: 10px;
+            padding: 1.2rem;
+            border: 1px solid #2a2a2a;
+        }
+        .month-card h4 {
+            color: #d4b483;
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #2a2a2a;
+            padding-bottom: 0.4rem;
+        }
+        .week-item {
+            padding: 0.4rem 0;
+            border-bottom: 1px solid #1f1f1f;
+            font-size: 0.9rem;
+        }
+        .button-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+        @media (max-width: 768px) {
+            .grid-2,
+            .grid-3,
+            .grid-4,
+            .calendar-grid,
+            .profile-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <h1>⛓️ Mistress Keysha + Cum Slut Becky 
+
+<small>Dubai Power Duo • Complete Empire Playbook</small></h1>
+
+        <!-- ==================== SECTION: DUO IDENTITY ==================== -->
+        <h2>🔥 The Dynamic: Sadistic Domme + Devoted Cum Slut</h2>
+        <div class="card">
+            <div class="profile-grid">
+                <div style="border-right: 1px solid #2a2a2a; padding-right: 1.5rem;">
+                    <h3 style="color:#b8860b;">👑 Mistress Keysha</h3>
+                    <ul>
+                        <li><strong>Title:</strong> Sadistic Ebony Goddess / Crush Goddess DXB</li>
+                        <li><strong>Location:</strong> Dubai (JVC) – Incall & luxury outcall</li>
+                        <li><strong>Nationality:</strong> Barbadian</li>
+                        <li><strong>Style:</strong> No mercy, hardcore BDSM, extreme fetishes, strap-on, trampling</li>
+                        <li><strong>Contact:</strong> WhatsApp ONLY – No nudes, no timewasters</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 style="color:#d4b483;">🧎‍♀️ Cum Slut Becky</h3>
+                    <ul>
+                        <li><strong>Title:</strong> Submissive GFE / Fetish Switch (also Mistress Pepper)</li>
+                        <li><strong>Location:</strong> Dubai (JVC) & Abu Dhabi</li>
+                        <li><strong>Age/Stats:</strong> 23, Jamaican, 154cm (5'1")</li>
+                        <li><strong>Style:</strong> Devoted cum slut, GFE, BDSM switch, anal, creampie, watersports</li>
+                        <li><strong>Management:</strong> Executive Assistant handles bookings</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="margin-top:1.5rem; background:#0d0d0d; padding:1rem; border-radius:8px; border-left:4px solid #b8860b;">
+                <p><span class="highlight">🔥 Duo Magic:</span> Keysha delivers sadistic control. Becky delivers devotion and filthy submission. Together: "Cruelty + Worship" = premium rates.</p>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: PLATFORMS ==================== -->
+        <h2>🖥️ Platform Links (Click to Open)</h2>
+        <div class="card">
+            <h3>📸 Subscription Platforms</h3>
+            <div class="button-group">
+                <a href="https://onlyfans.com" target="_blank" class="btn btn-gold">OnlyFans</a>
+                <a href="https://fansly.com" target="_blank" class="btn btn-gold">Fansly</a>
+                <a href="https://exclu.at" target="_blank" class="btn btn-gold">Exclu (0% Fee)</a>
+                <a href="https://ko-fi.com" target="_blank" class="btn btn-gold">Ko-fi</a>
+            </div>
+            <h3>🌍 Dubai Directories</h3>
+            <div class="button-group">
+                <a href="https://massagerepublic.com" target="_blank" class="btn">MassageRepublic</a>
+                <a href="https://secrethostess.com" target="_blank" class="btn">SecretHostess</a>
+                <a href="https://solo.to" target="_blank" class="btn">Solo.to</a>
+                <a href="https://lovehub.life" target="_blank" class="btn">LoveHUB</a>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: DUO PRICING ==================== -->
+        <h2>💰 Dubai Rates (AED) – Solo & Duo</h2>
+        <div class="card">
+            <table>
+                <tr><th>Service</th><th>Provider</th><th>Duration</th><th>Price (AED)</th></tr>
+                <tr><td><strong>Classic GFE</strong></td><td>Becky</td><td>1 hour</td><td>1,200</td></tr>
+                <tr><td><strong>Advanced Fetish</strong></td><td>Becky</td><td>1 hour</td><td>1,800</td></tr>
+                <tr><td><strong>Ultimate Devotion</strong></td><td>Becky</td><td>1 hour</td><td>2,500</td></tr>
+                <tr><td><strong>Sadistic Domination</strong></td><td>Keysha</td><td>1 hour</td><td>1,500 (incall) / 2,000 (outcall)</td></tr>
+                <tr><td><span class="highlight">🔥 Power Duo Session</span></td><td>Keysha + Becky</td><td>1 hour</td><td><span class="highlight">4,000</span></td></tr>
+                <tr><td><span class="highlight">🔥 Power Duo Session</span></td><td>Keysha + Becky</td><td>2 hours</td><td><span class="highlight">7,000 – 8,000</span></td></tr>
+            </table>
+            <p><strong>Deposit:</strong> 500 AED required via WhatsApp for location/details.</p>
+            <p><span class="highlight">Online Upsell:</span> Use OnlyFans/Fansly to promote exclusive duo content (PPV, customs, live streams) for global fans.</p>
+        </div>
+
+        <!-- ==================== SECTION: CONTENT VAULT ==================== -->
+        <h2>📦 Content Vault (Shoot in 1 Day)</h2>
+        <div class="card">
+            <div class="grid-2">
+                <div>
+                    <h3>📸 Photos (100 total)</h3>
+                    <ul>
+                        <li><strong>Keysha solo (30):</strong> Leather, boots, angry stare, strap-on poses.</li>
+                        <li><strong>Becky solo (20):</strong> Submissive poses, kneeling, spread, "cum slut" expressions.</li>
+                        <li><strong>Duo (50):</strong> Keysha over kneeling Becky, pulling hair/leash, slapping, boot licking.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>🎥 Videos (15 clips, 1-5 mins)</h3>
+                    <ul>
+                        <li><strong>POV Worship:</strong> Becky worshiping Keysha's boots/feet.</li>
+                        <li><strong>Degradation:</strong> Keysha slapping, spitting, humiliating Becky.</li>
+                        <li><strong>JOI:</strong> Keysha commanding viewer with Becky kneeling beside her.</li>
+                        <li><strong>Findom Rants:</strong> Keysha laughing while Becky counts cash.</li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <h3>📦 Long-form PPV (3 videos, 10-15 mins)</h3>
+                <ul>
+                    <li><strong>Video A:</strong> "Punishment & Devotion" – Keysha flogs Becky while she begs.</li>
+                    <li><strong>Video B:</strong> "Findom Training" – Keysha coaches Becky on draining subs.</li>
+                    <li><strong>Video C:</strong> "Morning Routine" – Keysha gets ready while Becky serves her.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: BIOS ==================== -->
+        <h2>🎨 Bios (Copy & Paste)</h2>
+        <div class="card">
+            <h3>📝 Keysha's Bio</h3>
+            <div class="copy-box">
+                Display Name: Mistress Keysha 👑 | Sadistic Ebony Goddess
+                Headline: Dubai Domme • No Mercy • WhatsApp Only
+
+                Bio:
+                Welcome to my temple of pain. I am Mistress Keysha.
+                Barbadian. Ebony. Cruel. Demanding.
+                Based in Dubai (JVC). Outcall to 5-star hotels.
+
+                My submissive, Cum Slut Becky, kneels beside you—but she serves ME first.
+                Together, we offer the ultimate power exchange.
+
+                ⛔ NO CHITCHAT. NO BEGGING WITHOUT TRIBUTE.
+                ✅ Age verify immediately. 💰 Tribute before DMing.
+                📸 Verified on MassageRepublic.
+
+                You comply or you log off. That is the order.
+            </div>
+            <h3>📝 Becky's Bio</h3>
+            <div class="copy-box">
+                Display Name: Cum Slut Becky 🧎‍♀️ | Devoted Submissive
+                Headline: GFE • Fetish • Switch • Dubai/JVC
+
+                Bio:
+                I'm Becky. 23. Jamaican. 5'1". Your devoted cum slut.
+                I offer GFE, advanced fetish, anal, creampie, swallowing, watersports.
+                I switch – I can be your submissive toy or your dominant Mistress Pepper.
+
+                Bookings managed by my EA. WhatsApp only. Deposit required.
+                Reviews: 5/5 – enthusiastic, open, and filthy.
+
+                Come play. I don't disappoint.
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: ONLINE PRICING ==================== -->
+        <h2>💰 Online Pricing (USD)</h2>
+        <div class="card">
+            <table>
+                <tr><th>Item</th><th>Price (USD)</th></tr>
+                <tr><td><strong>Monthly Subscription</strong></td><td><span class="highlight">$12.99</span> (First week: $6.49 for first 50 subs)</td></tr>
+                <tr><td><strong>PPV Mass DM (2x weekly)</strong></td><td>$10 – $25</td></tr>
+                <tr><td><strong>Custom Video (Keysha solo)</strong></td><td>$10/min</td></tr>
+                <tr><td><strong>Custom Video (Becky solo)</strong></td><td>$8/min</td></tr>
+                <tr><td><strong>Duo Custom Video</strong></td><td><span class="highlight">$15/min</span> (5-min minimum)</td></tr>
+                <tr><td><strong>Sexting Session (live pics)</strong></td><td>$3/min</td></tr>
+                <tr><td><strong>Findom Drain Game</strong></td><td>$50 – $500</td></tr>
+            </table>
+        </div>
+
+        <!-- ==================== SECTION: DAILY SCHEDULE ==================== -->
+        <h2>⏰ Daily Schedule (Dubai Time, GST)</h2>
+        <div class="card">
+            <div class="timeline-grid">
+                <span class="timeline-time">9:00 AM</span><span>Post 1 photo on X/Reddit (Keysha or duo teaser).</span>
+                <span class="timeline-time">10:00 AM</span><span>Reply to DMs on OnlyFans/Fansly. Becky handles her own or EA filters.</span>
+                <span class="timeline-time">12:00 PM</span><span>Post 1 short clip on X (degradation or worship).</span>
+                <span class="timeline-time">1:00 PM</span><span>Post 2 photos on main feed (Keysha solo + duo).</span>
+                <span class="timeline-time">3:00 PM</span><span>Post 1 photo on X/Reddit (Becky solo submissive pose).</span>
+                <span class="timeline-time">5:00 PM</span><span>Send PPV Mass DM to all active subs (rotate Keysha/Becky/duo).</span>
+                <span class="timeline-time">7:00 PM</span><span>Post 1 exclusive photo (BTS of duo shoot).</span>
+                <span class="timeline-time">9:00 PM</span><span><span class="highlight">GO LIVE</span> (Mon/Wed/Fri) – duo training, punishment, or findom drain.</span>
+                <span class="timeline-time">10:30 PM</span><span>Send "last chance" DM for today's PPV.</span>
+            </div>
+            <p><strong>Live Themes:</strong></p>
+            <ul>
+                <li><strong>Monday 1pm:</strong> "Judgment Hour" – Keysha roasts subs, Becky kneels as example.</li>
+                <li><strong>Wednesday 9pm:</strong> "Slave Training" – Keysha trains Becky live on commands.</li>
+                <li><strong>Friday 10pm:</strong> "Findom Friday" – duo drain game with tip goals.</li>
+            </ul>
+        </div>
+
+        <!-- ==================== SECTION: 3-MONTH CALENDAR ==================== -->
+        <h2>📆 3-Month Content Calendar</h2>
+        <div class="card">
+            <div class="calendar-grid">
+                <div class="month-card">
+                    <h4>📅 Month 1: ESTABLISH DYNAMIC</h4>
+                    <div class="week-item"><strong>Week 1 – Intro:</strong> Post bios, rules, solo intros. Live: Q&A.</div>
+                    <div class="week-item"><strong>Week 2 – Worship:</strong> Becky worshiping Keysha. Foot/boot content.</div>
+                    <div class="week-item"><strong>Week 3 – Punishment:</strong> Keysha punishing Becky (spanking, leashing). PPV push.</div>
+                    <div class="week-item"><strong>Week 4 – Findom:</strong> Introduce tribute goals. Live findom drain.</div>
+                </div>
+                <div class="month-card">
+                    <h4>📅 Month 2: DEEPEN FETISH</h4>
+                    <div class="week-item"><strong>Week 5 – Anal/Creampie:</strong> Becky's extreme content. Custom orders.</div>
+                    <div class="week-item"><strong>Week 6 – Watersports:</strong> Extreme kinks (with content warnings).</div>
+                    <div class="week-item"><strong>Week 7 – Switch:</strong> Becky as "Mistress Pepper" – submissive viewers.</div>
+                    <div class="week-item"><strong>Week 8 – Duo Collab:</strong> Shoutout-for-shoutout with Dubai creators.</div>
+                </div>
+                <div class="month-card">
+                    <h4>📅 Month 3: SCALE & AUTOMATE</h4>
+                    <div class="week-item"><strong>Week 9 – AI Twin:</strong> Set up digital twins (OhChat/HeyGen).</div>
+                    <div class="week-item"><strong>Week 10 – VIP Tier:</strong> Raise prices, VIP list for top tippers.</div>
+                    <div class="week-item"><strong>Week 11 – Paid Promo:</strong> Invest $200 in promo from big domme accounts.</div>
+                    <div class="week-item"><strong>Week 12 – Review:</strong> Analyze best content. Double down.</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: AUTOMATION TOOLS ==================== -->
+        <h2>🤖 Automation & Management Tools (Click to Open)</h2>
+
+        <div class="card">
+            <h3>💬 AI Chatbots & CRM</h3>
+            <div class="button-group">
+                <a href="https://supercreator.ai" target="_blank" class="btn btn-free">Supercreator – Free Tier</a>
+                <a href="https://creatorboost.ai" target="_blank" class="btn btn-trial">Creatorboost – 7-Day Trial</a>
+                <a href="https://onlymonster.ai" target="_blank" class="btn btn-trial">OnlyMonster – Free Trial</a>
+                <a href="https://hellofans.ai" target="_blank" class="btn btn-paid">HelloFans – Paid</a>
+                <a href="https://fans-crm.com" target="_blank" class="btn btn-free">Fans-CRM – 100% Free</a>
+                <a href="https://ofcreatorhub.com" target="_blank" class="btn btn-free">OfCreatorHub – Freemium</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>📅 Content Scheduling</h3>
+            <div class="button-group">
+                <a href="https://addons.mozilla.org/firefox/addon/ofscheduler/" target="_blank" class="btn btn-free">OFScheduler – 100% Free</a>
+                <a href="https://streamersuite.com" target="_blank" class="btn btn-free">StreamerSuite – Free Tier</a>
+                <a href="https://brightbean.xyz/studio" target="_blank" class="btn btn-free">BrightBean Studio – 100% Free</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🛡️ Multi-Account Management (Anti-Detection)</h3>
+            <div class="button-group">
+                <a href="https://multilogin.com" target="_blank" class="btn btn-paid">Multilogin – Paid</a>
+                <a href="https://duoplus.com" target="_blank" class="btn btn-paid">DuoPlus – Paid</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>🎨 AI NSFW Generators (Optional – Use with Caution)</h3>
+            <div class="button-group">
+                <a href="https://genesisporn.net" target="_blank" class="btn btn-free">Genesisporn.net – Free Tier</a>
+                <a href="https://myimg.ai" target="_blank" class="btn btn-free">MyIMG.ai – Free Tier</a>
+            </div>
+            <div class="warning-box">
+                <strong>⚠️ LEGAL WARNING:</strong> Only use images of YOURSELF (Keysha/Becky) or consenting adults. Non-consensual deepfakes are illegal in the UAE and globally.
+            </div>
+        </div>
+
+        <!-- ==================== SECTION: QUICKSTART ==================== -->
+        <h2>⚡ QUICKSTART: Your First 7 Days</h2>
+        <div class="card">
+            <ul>
+                <li><strong>Day 1-2:</strong> Shoot 100 photos &amp; 18 videos (solo Keysha, solo Becky, duo). Organize folders.</li>
+                <li><strong>Day 3:</strong> Set up dedicated email. Create X/Twitter and Reddit accounts for both personas.</li>
+                <li><strong>Day 4:</strong> Verify OnlyFans &amp; Fansly. Submit IDs. Connect bank/PayPal.</li>
+                <li><strong>Day 5:</strong> Set up Exclu &amp; Ko-fi. Update MassageRepublic/Solo.to profiles with duo mention.</li>
+                <li><strong>Day 6:</strong> Install <strong>OFScheduler</strong> and <strong>Fans-CRM</strong> (both free). Schedule first week of posts. Set up automated welcome messages.</li>
+                <li><strong>Day 7:</strong> <span class="highlight">LAUNCH DAY!</span> Post on X/Reddit, go live together, send first PPV mass DM via Fans-CRM.</li>
+            </ul>
+            <div class="warning-box">
+                <strong>Dubai Discretion Reminder:</strong> WhatsApp only. No explicit public advertising. Keep online content behind age-gated paywalls.
+            </div>
+            <p style="margin-top:1rem;">🔥 You have a unique selling point: the sadistic goddess + the devoted cum slut. Own it. Command it. Profit.</p>
+        </div>
+
+        <!-- ==================== SECTION: THE MATH ==================== -->
+        <h2>🧮 The $10,000 Monthly Math (USD)</h2>
+        <div class="card">
+            <div class="grid-2">
+                <div>
+                    <h3>Scenario A (Subscription Heavy)</h3>
+                    <p><strong>500 fans</strong> × <strong>$20/month</strong> = <span class="highlight">$10,000</span></p>
+                </div>
+                <div>
+                    <h3>Scenario B (Mixed – More Realistic)</h3>
+                    <p><strong>200 fans</strong> × $10 subscription = $2,000</p>
+                    <p>+ <strong>$8,000</strong> from PPV, customs, tips, and Dubai sessions = <span class="highlight">$10,000</span></p>
+                    <p>One UAE duo booking = $1,000+ USD. Use that to fast-track your goal.</p>
+                </div>
+            </div>
+        </div>
+
+        <p style="text-align: center; margin-top: 3rem; color: #666; font-size: 0.9rem;">Built for Mistress Keysha &amp; Cum Slut Becky – Dubai's Most Feared &amp; Desired Duo.</p>
+
+    </div>
+</body>
+</html>
+```
+
+---
